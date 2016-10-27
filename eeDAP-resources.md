@@ -1,3 +1,5 @@
+https://github.com/DIDSR/eeDAP/blob/wiki/ProjectHome.md
+
 # Releases, Packages
 These are mainly for end users.
 https://github.com/DIDSR/eeDAP/releases

@@ -1,12 +1,10 @@
-https://github.com/DIDSR/eeDAP/blob/wiki/ProjectHome.md
-
 # Releases, Packages
 These are mainly for end users.
 https://github.com/DIDSR/eeDAP/releases
 
 # Manual
-pdf … http://didsr.github.io/eeDAP/000_EEDAP/manualPDFDraft/EEdap.pdf
-HTML … http://didsr.github.io/eeDAP/000_EEDAP/manualHTMLDraft/EEdap.pdf
+ * pdf … http://didsr.github.io/eeDAP/000_EEDAP/manualPDFDraft/EEdap.pdf
+ * HTML … http://didsr.github.io/eeDAP/000_EEDAP/manualHTMLDraft/
 
 # Source Code
 This is mainly for developers.

@@ -1,4 +1,7 @@
 # Microscope to WSI registration accuracy study guide line
+## Glass slides in brown slide case next to microscope. 
+1. Group 1: 14,15,16
+2. Group 2: 11,12,13
 ## A.Set up
 1. Launch Matlab 2019a, and visit “C:\000_GITHUB\eeDAP\registrationStudyMicToWSI\src” directory.
 2. Run “Administrator_Input_Screen.m” function

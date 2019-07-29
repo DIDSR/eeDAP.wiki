@@ -29,5 +29,4 @@ http://medicalimaging.spiedigitallibrary.org/article.aspx?articleid=1936132
 Updates since paper: support for usb camera and prior stage, transition from imagescope.dll to bioformats routines = open microscopy environment (OME)
 
 = Registration accuracy study =
-eeDAP driven workflow
-User driven workflow
+* [[User-driven-registration-accuracy-study-workflow]]

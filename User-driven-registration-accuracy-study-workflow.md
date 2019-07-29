@@ -1,5 +1,5 @@
 # Microscope to WSI registration accuracy study guide line
-## Glass slides in brown slide case next to microscope. 
+## Glass slides: in brown slide case next to microscope. 
 1. Group 1: 14,15,16
 2. Group 2: 11,12,13
 ## A.Set up

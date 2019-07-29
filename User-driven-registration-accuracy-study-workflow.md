@@ -7,7 +7,7 @@
 2. Following input file, use correct lens (mag_lres, mag_hres)  to do global registration (http://didsr.github.io/eeDAP/000_EEDAP/manualHTML/slide_registration_window.htm?ms=AAA%3D&st=MA%3D%3D&sct=NTAw&mw=MjQw). 
 3. Do eyepiece to camera registration.
 ## C. Measure registration accuracy
-### i. Input user ID "name+time(ddmmyyyy)
+### i. Input user ID "name+time(ddmmyyyy)"
 ### ii. For each ROI
 1. Use joystick move microscope. Make sure there is a small target (eg corner of a cell) in the center of eyepiece (cross of reticle)
 2. Click “Get Global Registration WSI ROI” button in eeDAP

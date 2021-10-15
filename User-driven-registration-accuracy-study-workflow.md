@@ -7,7 +7,7 @@
 2. Run “Administrator_Input_Screen.m” function
 ## B.Global Registration
 1. Following input file (wsi_slot_x), load glass slides.
-2. Following input file, use correct lens (mag_lres, mag_hres)  to do global registration (http://didsr.github.io/eeDAP/000_EEDAP/manualHTML/slide_registration_window.htm?ms=AAA%3D&st=MA%3D%3D&sct=NTAw&mw=MjQw). 
+2. Following input file, use correct lens (mag_lres, mag_hres)  to do global registration [LINK](http://didsr.github.io/eeDAP/000_EEDAP/manualHTML/slide_registration_window.htm?ms=AAA%3D&st=MA%3D%3D&sct=NTAw&mw=MjQw). 
 3. Do eyepiece to camera registration.
 ## C. Measure registration accuracy
 ### i. Input user ID "name+time(ddmmyyyy)"
